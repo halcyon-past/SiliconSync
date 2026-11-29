@@ -1,0 +1,129 @@
+{
+  "date": "2026-11-29",
+  "headline": "Tech's Turbulent Horizon: AI, Asteroids, and Geopolitics Converge",
+  "summary": "This week, the tech landscape was a volatile mix of cosmic ambition, geopolitical friction, and the relentless march of artificial intelligence. A European spacecraft, Hera, returned a 'chaotic scene' from the aftermath of an asteroid deflection experiment, a stark reminder of humanity's growing capabilities in space. Yet, this celestial triumph was grounded by earthly concerns, as reports surfaced of Iran allegedly using Starlink for military operations against the U.S., highlighting the dual-use dilemma of advanced connectivity. Meanwhile, Nvidia paused chip shipments to Southeast Asia, signaling ongoing supply chain vulnerabilities and escalating geopolitical pressures shaping the global tech economy, further compounded by revelations of Intel's past regulatory battles.\n\nAt the heart of the industry's ferment, AI continued its disruptive trajectory, though not without controversy. Anthropic found itself denying claims that its Claude AI was 'trained to sabotage work,' underscoring persistent ethical and safety concerns within generative models. This comes amidst broader market skirmishes, with OpenAI filing a countersuit accusing Apple of 'unlawfully pressuring vendors,' hinting at deeper antitrust battles defining the next generation of platform control. Adding to the competitive fray, Google alternative Kagi launched a new Gmail rival, signifying a push towards specialized, privacy-focused alternatives in core web services, while Japan's Sakana AI emphasized its homegrown models' significance beyond national security, pointing to a diversifying global AI ecosystem.\n\nHardware innovation offered both nostalgia and glimpses into the future of personal tech and mobility. Apple's 'iPhone Duo' seemingly redefined user interaction, suggesting a powerful shift in smartphone design. Concurrently, the 2026 Kindle Paperwhite brought back physical page-turn buttons, a nod to user preference over minimalist design. In the automotive sector, Ford unveiled the GT41, signaling renewed ambition for racing dominance, while Volvo showcased its updated 2028 plug-in hybrids, pushing boundaries in battery and sustainable vehicle technology, reinforcing the industry's drive towards electrification.\n\nDigital platforms grappled with user safety and market diversification. X finally implemented parental controls, a long-overdue feature for the social media giant, reflecting increasing pressure for platform accountability. In a move towards greater inclusivity, a new sports app launched specifically for women's sports, tapping into underserved markets and fostering niche communities. These developments, alongside the buzz around Grand Theft Auto VI, underscore a broader conversation about the value of meticulous, non-expeditious development in an industry often obsessed with 'efficiency' – a subtle commentary on the current pace of AI innovation.\n\nAs these narratives unfold, the coming months promise intense scrutiny on AI governance and ethics, particularly as advanced models become more pervasive. Watch for escalating legal battles between tech titans, further shifts in global supply chain strategies driven by geopolitical tensions, and the continued evolution of space technology, which will undoubtedly bring both unprecedented opportunities and complex challenges.",
+  "articles": [
+    {
+      "title": "European spacecraft finds chaotic scene after asteroid deflection experiment",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/",
+      "published_at": "Wed, 25 Nov 2026 22:36:45 +0000"
+    },
+    {
+      "title": "Google search alternative Kagi launches Gmail rival",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/11/google-search-alternative-kagi-launches-gmail-rival/",
+      "published_at": "Wed, 25 Nov 2026 20:57:09 +0000"
+    },
+    {
+      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+      "published_at": "Thu, 26 Nov 2026 20:03:54 +0000"
+    },
+    {
+      "title": "Is Alice Huang a spy or not?",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/",
+      "published_at": "Thu, 26 Nov 2026 20:00:00 +0000"
+    },
+    {
+      "title": "X finally gets parental controls after 20 years",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/",
+      "published_at": "Thu, 26 Nov 2026 19:31:50 +0000"
+    },
+    {
+      "title": "Ford unveils the GT41 as it hopes to win Le Mans again",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/cars/2026/11/ford-unveils-the-gt41-as-it-hopes-to-win-le-mans-again/",
+      "published_at": "Thu, 26 Nov 2026 18:00:29 +0000"
+    },
+    {
+      "title": "A month with the iPhone Duo has changed how I use my phone",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/",
+      "published_at": "Thu, 26 Nov 2026 17:00:00 +0000"
+    },
+    {
+      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
+      "published_at": "Thu, 26 Nov 2026 16:00:00 +0000"
+    },
+    {
+      "title": "Draining peatlands is responsible for a few percent of our global warming",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/11/draining-peatlands-is-responsible-for-a-few-percent-of-our-global-warming/",
+      "published_at": "Thu, 26 Nov 2026 12:15:42 +0000"
+    },
+    {
+      "title": "From minimalist to maximalist: Ars staffers show off their home offices",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/features/2026/11/from-minimalist-to-maximalist-ars-staffers-show-off-their-home-offices/",
+      "published_at": "Thu, 26 Nov 2026 12:00:14 +0000"
+    },
+    {
+      "title": "Iran reportedly used Starlink in military operations against U.S.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "published_at": "Sat, 28 Nov 2026 22:28:01 +0000"
+    },
+    {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "published_at": "Sat, 28 Nov 2026 20:45:00 +0000"
+    },
+    {
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "published_at": "Sat, 28 Nov 2026 17:46:47 +0000"
+    },
+    {
+      "title": "This new sports app is designed specifically for women’s sports",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+      "published_at": "Sat, 28 Nov 2026 16:43:39 +0000"
+    },
+    {
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "published_at": "Sat, 28 Nov 2026 14:00:00 +0000"
+    },
+    {
+      "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
+      "published_at": "Sat, 28 Nov 2026 12:00:20 +0000"
+    },
+    {
+      "title": "The best Black Friday deals Ars could find",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
+      "published_at": "Fri, 27 Nov 2026 17:05:37 +0000"
+    },
+    {
+      "title": "Intel faced a choice: Give Trump 10% or face the consequences",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
+      "published_at": "Fri, 27 Nov 2026 12:05:01 +0000"
+    },
+    {
+      "title": "Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026/",
+      "published_at": "Fri, 27 Nov 2026 11:30:04 +0000"
+    },
+    {
+      "title": "Volvo's big batteries: We drive its updated 2028 plug-in hybrids",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/cars/2026/11/volvos-big-batteries-we-drive-its-updated-2028-plug-in-hybrids/",
+      "published_at": "Fri, 27 Nov 2026 08:00:53 +0000"
+    }
+  ],
+  "image_path": "/assets/headers/2026-11-29.svg",
+  "generated_at": "2026-11-29T14:25:09+05:30"
+}

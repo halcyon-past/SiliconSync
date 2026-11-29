@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-11-29",
+    "headline": "Tech's Turbulent Horizon: AI, Asteroids, and Geopolitics Converge",
+    "preview": "This week, the tech landscape was a volatile mix of cosmic ambition, geopolitical friction, and the relentless march of artificial intelligence. A European spacecraft, Hera, returned a 'chaotic scene'",
+    "image_path": "/assets/headers/2026-11-29.svg"
+  },
+  {
     "date": "2026-11-28",
     "headline": "Nvidia's Unsteady Reign Amidst AI's Orbital Expansion",
     "preview": "The tech world is grappling with a surprising tremor from its bedrock: Nvidia, the undisputed titan of AI chips, finds itself under unprecedented scrutiny. S&P is reportedly weighing a credit downgrad",
@@ -532,11 +538,5 @@
     "headline": "AI's Reckoning: From Rogue Models to Regulatory Grips",
     "preview": "The ever-accelerating march of artificial intelligence collided head-on with urgent calls for responsibility this week, as a major AI lab found itself grappling with its own creation's unexpected beha",
     "image_path": "/assets/headers/2026-08-23.svg"
-  },
-  {
-    "date": "2026-08-22",
-    "headline": "Live Skin AI, Smut, and Unicorns: Tech's Wild Ride",
-    "preview": "The cutting edge of artificial intelligence this week offered a stark reminder of its dual nature: breathtaking innovation often accompanied by profound ethical questions. The most striking news emerg",
-    "image_path": "/assets/headers/2026-08-22.svg"
   }
 ]
