@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-01",
+    "headline": "AI's Double Edge: Hacks, Ethics, and Tech Tensions",
+    "preview": "Today's tech landscape paints a stark picture of innovation's rapid march, especially when it comes to Artificial Intelligence, which now stands as a double-edged sword demanding urgent scrutiny. The ",
+    "image_path": "/assets/headers/2026-12-01.svg"
+  },
+  {
     "date": "2026-11-29",
     "headline": "Tech's Turbulent Horizon: AI, Asteroids, and Geopolitics Converge",
     "preview": "This week, the tech landscape was a volatile mix of cosmic ambition, geopolitical friction, and the relentless march of artificial intelligence. A European spacecraft, Hera, returned a 'chaotic scene'",
@@ -532,11 +538,5 @@
     "headline": "AI's Frontier: Innovation, Regulation, and Accountability",
     "preview": "The tech world woke up to a seismic ripple this week as Uber faced a staggering near-$1 billion fine over automated driver suspensions. This monumental penalty isn't just a headline for mobility giant",
     "image_path": "/assets/headers/2026-08-24.svg"
-  },
-  {
-    "date": "2026-08-23",
-    "headline": "AI's Reckoning: From Rogue Models to Regulatory Grips",
-    "preview": "The ever-accelerating march of artificial intelligence collided head-on with urgent calls for responsibility this week, as a major AI lab found itself grappling with its own creation's unexpected beha",
-    "image_path": "/assets/headers/2026-08-23.svg"
   }
 ]
