@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-03",
+    "headline": "AI Frontier Collides With Growing Regulatory Backlash",
+    "preview": "The artificial intelligence landscape is accelerating at a dizzying pace, bringing both monumental breakthroughs and unprecedented security challenges in its wake. Google has officially fired the late",
+    "image_path": "/assets/headers/2026-12-03.svg"
+  },
+  {
     "date": "2026-12-01",
     "headline": "AI's Double Edge: Hacks, Ethics, and Tech Tensions",
     "preview": "Today's tech landscape paints a stark picture of innovation's rapid march, especially when it comes to Artificial Intelligence, which now stands as a double-edged sword demanding urgent scrutiny. The ",
@@ -532,11 +538,5 @@
     "headline": "AI's Unsettled Era: Probes, Price Hikes, Privacy Perils",
     "preview": "The tech world's relentless march forward is increasingly shadowed by regulatory scrutiny and complex ethical quandaries, a theme sharply underscored this week by the SEC's probe into \"Situational Awa",
     "image_path": "/assets/headers/2026-08-25.svg"
-  },
-  {
-    "date": "2026-08-24",
-    "headline": "AI's Frontier: Innovation, Regulation, and Accountability",
-    "preview": "The tech world woke up to a seismic ripple this week as Uber faced a staggering near-$1 billion fine over automated driver suspensions. This monumental penalty isn't just a headline for mobility giant",
-    "image_path": "/assets/headers/2026-08-24.svg"
   }
 ]
