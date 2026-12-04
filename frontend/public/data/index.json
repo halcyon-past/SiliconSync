@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-04",
+    "headline": "AI Valuations Soar Amid Regulatory and Security Storms",
+    "preview": "The artificial intelligence gold rush continues to defy gravity, underscored by astronomical capital injections and soaring valuations. Inference powerhouse Baseten has just secured a staggering $3 bi",
+    "image_path": "/assets/headers/2026-12-04.svg"
+  },
+  {
     "date": "2026-12-03",
     "headline": "AI Frontier Collides With Growing Regulatory Backlash",
     "preview": "The artificial intelligence landscape is accelerating at a dizzying pace, bringing both monumental breakthroughs and unprecedented security challenges in its wake. Google has officially fired the late",
@@ -532,11 +538,5 @@
     "headline": "Space Builds, AI Evolves, Robots Ignite",
     "preview": "The boundless ambition of the tech world was vividly on display this week, none more so than in the cosmic realm. As reports suggested a temporary lull at the world's busiest spaceport, the real story",
     "image_path": "/assets/headers/2026-08-26.svg"
-  },
-  {
-    "date": "2026-08-25",
-    "headline": "AI's Unsettled Era: Probes, Price Hikes, Privacy Perils",
-    "preview": "The tech world's relentless march forward is increasingly shadowed by regulatory scrutiny and complex ethical quandaries, a theme sharply underscored this week by the SEC's probe into \"Situational Awa",
-    "image_path": "/assets/headers/2026-08-25.svg"
   }
 ]
