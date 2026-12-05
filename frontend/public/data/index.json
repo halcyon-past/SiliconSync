@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-05",
+    "headline": "Silicon Valley Under Scrutiny: AI Titans Face Reckoning",
+    "preview": "The tech world is currently reeling from a compounding series of regulatory and institutional shocks, led by an intensifying crisis at Nvidia. Following a grueling Senate hearing that exposed severe m",
+    "image_path": "/assets/headers/2026-12-05.svg"
+  },
+  {
     "date": "2026-12-04",
     "headline": "AI Valuations Soar Amid Regulatory and Security Storms",
     "preview": "The artificial intelligence gold rush continues to defy gravity, underscored by astronomical capital injections and soaring valuations. Inference powerhouse Baseten has just secured a staggering $3 bi",
@@ -532,11 +538,5 @@
     "headline": "AI's Unstoppable Rise Meets Regulatory Scrutiny",
     "preview": "The tech world is collectively holding its breath as the AI arms race escalates to staggering new heights. This week saw Amazon dramatically triple its orders for Nvidia chips, a clear signal of insat",
     "image_path": "/assets/headers/2026-08-27.svg"
-  },
-  {
-    "date": "2026-08-26",
-    "headline": "Space Builds, AI Evolves, Robots Ignite",
-    "preview": "The boundless ambition of the tech world was vividly on display this week, none more so than in the cosmic realm. As reports suggested a temporary lull at the world's busiest spaceport, the real story",
-    "image_path": "/assets/headers/2026-08-26.svg"
   }
 ]
