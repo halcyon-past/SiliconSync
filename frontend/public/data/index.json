@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-06",
+    "headline": "Geopolitics, AI Surges, and Silicon Strain Dominate",
+    "preview": "From geopolitical tremors in low Earth orbit to astronomical financial milestones, the tech landscape is spinning at a dizzying velocity. The big story centers on escalating international friction as ",
+    "image_path": "/assets/headers/2026-12-06.svg"
+  },
+  {
     "date": "2026-12-05",
     "headline": "Silicon Valley Under Scrutiny: AI Titans Face Reckoning",
     "preview": "The tech world is currently reeling from a compounding series of regulatory and institutional shocks, led by an intensifying crisis at Nvidia. Following a grueling Senate hearing that exposed severe m",
@@ -532,11 +538,5 @@
     "headline": "Tech's Crossroads: AI Ethics, Mega-Deals, Policy Battles",
     "preview": "The tech world woke today to a stunning reminder of the double-edged sword that is artificial intelligence, as an explosive lawsuit *alleges* that Elon Musk's xAI leveraged illicit data, specifically ",
     "image_path": "/assets/headers/2026-08-28.svg"
-  },
-  {
-    "date": "2026-08-27",
-    "headline": "AI's Unstoppable Rise Meets Regulatory Scrutiny",
-    "preview": "The tech world is collectively holding its breath as the AI arms race escalates to staggering new heights. This week saw Amazon dramatically triple its orders for Nvidia chips, a clear signal of insat",
-    "image_path": "/assets/headers/2026-08-27.svg"
   }
 ]

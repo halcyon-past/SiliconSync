@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-06",
+  "headline": "Geopolitics, AI Surges, and Silicon Strain Dominate",
+  "summary": "From geopolitical tremors in low Earth orbit to astronomical financial milestones, the tech landscape is spinning at a dizzying velocity. The big story centers on escalating international friction as US officials reveal that China has conducted the first-ever test of a novel space weapon unseen by rival powers, injecting fresh urgency into global defense and infrastructure security. Meanwhile, earthly concerns are no less dramatic, highlighted by TSMC’s massive $100 billion expansion of its Arizona manufacturing footprint, underscoring an insatiable global appetite for advanced silicon.\n\nArtificial intelligence continues to rewrite both corporate balance sheets and regulatory playbooks. OpenAI is reportedly cruising at an astonishing $50 billion in annualized revenue, yet the sector faces growing pains: YouTube is drawing a hard line by cutting off fully AI-generated tracks from subscription payouts, and platforms like TikTok are under intense scrutiny over algorithmic rabbit holes targeting teenage vulnerabilities. Concurrently, regulatory pressure is mounting. California has struck back at chatbot fatigue by passing a mandate allowing customers to demand human agents starting in 2027, signaling a legislative shift toward human-centric support.\n\nHardware and security ecosystems are undergoing parallel recalibrations. Nvidia and its charismatic CEO, Jensen Huang, find themselves under intense scrutiny following a rough Senate hearing and subsequent SEC filings faulting leadership amid an ongoing probe. Despite the turbulence, consumer hardware innovation presses forward with novel form factors like budget-friendly AI rings and expanding foldable app ecosystems. On the infrastructure front, Google's Chrome has dropped a security bombshell, announcing it will halt trust in popular HTTPS certificates by March, while researchers grapple with newfound cryptography vulnerabilities.\n\nAs we look ahead, the convergence of aggressive AI monetization, tightening regulatory frameworks, and shifting hardware standards will dictate the tech sector's trajectory. Watch for how enterprises adapt to impending human-agent mandates and whether upcoming cryptographic and security shifts cause friction across the web this spring.",
+  "articles": [
+    {
+      "title": "US official: China tested a new kind of space weapon nobody else has",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+      "published_at": "Sat, 05 Dec 2026 20:24:32 +0000"
+    },
+    {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "published_at": "Sat, 05 Dec 2026 20:22:40 +0000"
+    },
+    {
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "published_at": "Sat, 05 Dec 2026 18:51:03 +0000"
+    },
+    {
+      "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+      "published_at": "Sat, 05 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "title": "Jensen Huang does not recall",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "published_at": "Sat, 05 Dec 2026 16:45:11 +0000"
+    },
+    {
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "published_at": "Sat, 05 Dec 2026 16:15:00 +0000"
+    },
+    {
+      "title": "8 more iPhone Duo apps that put its foldable screen to good use",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
+      "published_at": "Sat, 05 Dec 2026 15:18:36 +0000"
+    },
+    {
+      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+      "published_at": "Sat, 05 Dec 2026 12:00:40 +0000"
+    },
+    {
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "published_at": "Sat, 05 Dec 2026 01:29:08 +0000"
+    },
+    {
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "published_at": "Sat, 05 Dec 2026 00:14:47 +0000"
+    },
+    {
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "published_at": "Fri, 04 Dec 2026 22:52:03 +0000"
+    },
+    {
+      "title": "Yo is back to remind us of a time when the internet was fun",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+      "published_at": "Fri, 04 Dec 2026 22:22:13 +0000"
+    },
+    {
+      "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+      "published_at": "Fri, 04 Dec 2026 22:14:15 +0000"
+    },
+    {
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "published_at": "Fri, 04 Dec 2026 22:07:35 +0000"
+    },
+    {
+      "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+      "published_at": "Fri, 04 Dec 2026 21:12:07 +0000"
+    },
+    {
+      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+      "published_at": "Fri, 04 Dec 2026 20:37:49 +0000"
+    },
+    {
+      "title": "Chrome will stop trusting popular HTTPS certificates in March",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+      "published_at": "Fri, 04 Dec 2026 20:09:20 +0000"
+    },
+    {
+      "title": "Ars Live: How to make sure AI benefits society",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "published_at": "Fri, 04 Dec 2026 19:48:39 +0000"
+    },
+    {
+      "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
+      "published_at": "Fri, 04 Dec 2026 19:39:23 +0000"
+    },
+    {
+      "title": "The European Space Agency is seeking its own human spaceflight program",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
+      "published_at": "Fri, 04 Dec 2026 18:27:06 +0000"
+    }
+  ],
+  "image_path": "/assets/headers/2026-12-06.svg",
+  "generated_at": "2026-12-06T14:29:48+05:30"
+}
