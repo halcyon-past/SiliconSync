@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-07",
+    "headline": "AI Hype Collides With Reality and Regulation",
+    "preview": "The tech industry is waking up to a severe reality check, highlighted by the sudden shutdown of the once-$100M-valued vibe-coding startup Anything and the quiet implosion of a high-profile robo-soldie",
+    "image_path": "/assets/headers/2026-12-07.svg"
+  },
+  {
     "date": "2026-12-06",
     "headline": "Geopolitics, AI Surges, and Silicon Strain Dominate",
     "preview": "From geopolitical tremors in low Earth orbit to astronomical financial milestones, the tech landscape is spinning at a dizzying velocity. The big story centers on escalating international friction as ",
@@ -532,11 +538,5 @@
     "headline": "AI Breakthroughs & Privacy Backlash Define Tech's Day",
     "preview": "The tech world today paints a picture of audacious innovation tempered by an insistent demand for privacy and accountability. At the forefront, the dream of self-improving AI moved a step closer to re",
     "image_path": "/assets/headers/2026-08-29.svg"
-  },
-  {
-    "date": "2026-08-28",
-    "headline": "Tech's Crossroads: AI Ethics, Mega-Deals, Policy Battles",
-    "preview": "The tech world woke today to a stunning reminder of the double-edged sword that is artificial intelligence, as an explosive lawsuit *alleges* that Elon Musk's xAI leveraged illicit data, specifically ",
-    "image_path": "/assets/headers/2026-08-28.svg"
   }
 ]

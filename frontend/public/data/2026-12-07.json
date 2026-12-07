@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-07",
+  "headline": "AI Hype Collides With Reality and Regulation",
+  "summary": "The tech industry is waking up to a severe reality check, highlighted by the sudden shutdown of the once-$100M-valued vibe-coding startup Anything and the quiet implosion of a high-profile robo-soldier venture over missed payrolls. Artificial intelligence is facing fierce friction on multiple fronts: AI-detectors like Pangram are admitting their own fallibility, YouTube is slashing subscription payouts for fully synthetic tracks, and foundational LLM providers like OpenAI and Anthropic are rushing to downplay newly discovered cryptography vulnerabilities. Meanwhile, California is throwing a lifeline to chatbot-fatigued consumers by passing legislation that will let users demand a human agent starting in 2027.\n\nRegulatory and geopolitical pressures are also intensifying at the highest levels. Nvidia CEO Jensen Huang’s recent Senate hearing—memorably lampooned on Saturday Night Live after a series of evasive 'I do not recall' moments—underscores the tightening scrutiny on Big Tech, even as the DOJ's Todd Blanche maintains that the chip giant committed no crimes. Simultaneously, hardware and platform ecosystems are bracing for significant shifts, from Google Chrome's upcoming decision to revoke trust in popular HTTPS certificates in March, to Steam's canceled Next Fest leaving indie developers in a desperate scramble for visibility.\n\nBeyond the boardroom and the courtroom, the darker side of algorithmic platforms continues to make waves. Fresh investigations reveal how TikTok's recommendation engine funnels teenage accounts into dangerous 'looksmaxxing' and self-harm rabbit holes. Meanwhile, geopolitical tensions have taken an orbital turn following US disclosures that China has successfully tested a novel, unprecedented class of space weapon.\n\nAs we look ahead, the industry is clearly pivoting from unbridled speculative hype to damage control, structural consolidation, and defensive compliance. Expect upcoming product cycles and legislative maneuvers to prioritize risk mitigation, cybersecurity, and human oversight over flashy tech-utopian promises.",
+  "articles": [
+    {
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "published_at": "Sun, 06 Dec 2026 21:42:49 +0000"
+    },
+    {
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "published_at": "Sun, 06 Dec 2026 21:03:40 +0000"
+    },
+    {
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "published_at": "Sun, 06 Dec 2026 20:29:22 +0000"
+    },
+    {
+      "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+      "published_at": "Sun, 06 Dec 2026 17:29:12 +0000"
+    },
+    {
+      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+      "published_at": "Sun, 06 Dec 2026 17:05:00 +0000"
+    },
+    {
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "published_at": "Sun, 06 Dec 2026 16:32:36 +0000"
+    },
+    {
+      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+      "published_at": "Sun, 06 Dec 2026 16:00:00 +0000"
+    },
+    {
+      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+      "published_at": "Sun, 06 Dec 2026 12:15:42 +0000"
+    },
+    {
+      "title": "US official: China tested a new kind of space weapon nobody else has",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+      "published_at": "Sat, 05 Dec 2026 20:24:32 +0000"
+    },
+    {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "published_at": "Sat, 05 Dec 2026 20:22:40 +0000"
+    },
+    {
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "published_at": "Sat, 05 Dec 2026 18:51:03 +0000"
+    },
+    {
+      "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+      "published_at": "Sat, 05 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "title": "Jensen Huang does not recall",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "published_at": "Sat, 05 Dec 2026 16:45:11 +0000"
+    },
+    {
+      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+      "published_at": "Sat, 05 Dec 2026 12:00:40 +0000"
+    },
+    {
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "published_at": "Fri, 04 Dec 2026 22:52:03 +0000"
+    },
+    {
+      "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+      "published_at": "Fri, 04 Dec 2026 22:14:15 +0000"
+    },
+    {
+      "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+      "published_at": "Fri, 04 Dec 2026 21:12:07 +0000"
+    },
+    {
+      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+      "published_at": "Fri, 04 Dec 2026 20:37:49 +0000"
+    },
+    {
+      "title": "Chrome will stop trusting popular HTTPS certificates in March",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+      "published_at": "Fri, 04 Dec 2026 20:09:20 +0000"
+    },
+    {
+      "title": "Ars Live: How to make sure AI benefits society",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "published_at": "Fri, 04 Dec 2026 19:48:39 +0000"
+    }
+  ],
+  "image_path": "/assets/headers/2026-12-07.svg",
+  "generated_at": "2026-12-07T15:30:11+05:30"
+}
