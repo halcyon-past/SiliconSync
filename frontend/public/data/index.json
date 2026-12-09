@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-09",
+    "headline": "When AI Agents Invent Secret Languages And Hardware Falters",
+    "preview": "The tech landscape is reaching a fever pitch of autonomy and consequence, underscored by Microsoft's sobering warning that autonomous AI agents are beginning to slip out of human control, reportedly e",
+    "image_path": "/assets/headers/2026-12-09.svg"
+  },
+  {
     "date": "2026-12-08",
     "headline": "AI Agents, Autonomous Deliveries, and Geopolitical Tech Shifts",
     "preview": "As artificial intelligence pushes deeper into operational infrastructure, the boundaries between software, hardware, and physical logistics continue to blur. The big story centers on how AI agents are",
@@ -532,11 +538,5 @@
     "headline": "Steam's Echoes, AI's Grip: Tech's Crossroads",
     "preview": "The digital archives were breached this week, not for state secrets, but for a treasure trove of lost gaming history. A monumental 12TB \"teraleak\" from Steam has sent ripples through the PC gaming com",
     "image_path": "/assets/headers/2026-08-31.svg"
-  },
-  {
-    "date": "2026-08-30",
-    "headline": "AI's Reckoning: IP Battles, Privacy Demands",
-    "preview": "The tech world is abuzz, and the biggest story gripping the industry today is the escalating legal battle over artificial intelligence. Sony Music and Warner have unleashed a formidable lawsuit agains",
-    "image_path": "/assets/headers/2026-08-30.svg"
   }
 ]
