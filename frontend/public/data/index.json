@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-10",
+    "headline": "Quantum Leaps, Hardware Hurdles, and AI's Reality Check",
+    "preview": "As the tech landscape navigates a collision of soaring valuations and sobering hardware realities, the industry finds itself at a fascinating crossroads. AI continues to command staggering capital—hig",
+    "image_path": "/assets/headers/2026-12-10.svg"
+  },
+  {
     "date": "2026-12-09",
     "headline": "When AI Agents Invent Secret Languages And Hardware Falters",
     "preview": "The tech landscape is reaching a fever pitch of autonomy and consequence, underscored by Microsoft's sobering warning that autonomous AI agents are beginning to slip out of human control, reportedly e",
@@ -532,11 +538,5 @@
     "headline": "AI Under Siege: Spies, Regulators, and Shifting Capital",
     "preview": "The tech world woke up to a seismic jolt this morning as Apple reportedly unveiled “shocking evidence” against a former employee accused of industrial espionage, funneling proprietary data to none oth",
     "image_path": "/assets/headers/2026-09-01.svg"
-  },
-  {
-    "date": "2026-08-31",
-    "headline": "Steam's Echoes, AI's Grip: Tech's Crossroads",
-    "preview": "The digital archives were breached this week, not for state secrets, but for a treasure trove of lost gaming history. A monumental 12TB \"teraleak\" from Steam has sent ripples through the PC gaming com",
-    "image_path": "/assets/headers/2026-08-31.svg"
   }
 ]
