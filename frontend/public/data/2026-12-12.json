@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-12",
+  "headline": "From Quantum Quests to Corporate Quagmire: Tech's Wild Ride",
+  "summary": "When NASA has to resort to the ultimate universal fix—turning Voyager 1 off and on again—you know the tech landscape is pushing into uncharted territory. Space exploration remains a paradox of ancient marvels and fresh commercialization, punctuated this week by custom space programs hitting the market and nostalgic efforts to digitize Arthur C. Clarke's correspondence. Yet, back on Earth, the friction between high-tech ambition and terrestrial reality is growing louder, quite literally, as surging delivery drone noise sparks a wave of public backlash and grassroots flight tracking.\n\nMeanwhile, the artificial intelligence boom is facing a sobering reckoning across both policy and performance. Jensen Huang endured another bruising session in Congress as Nvidia’s stock surrendered its recent gains entirely, reflecting a nervous market. From national security debates surrounding AI clearance requirements to the explosive rise of fresh cooling startups pulling in $320M to tame power-hungry data center infrastructure, the industry is grappling with its own physical and regulatory limits. Even as figures like Anthropic's Tom Brown try to shape the next generation of thinkers, the administrative and infrastructural bloat of the AI gold rush is impossible to ignore.\n\nSoftware efficiency and corporate gatekeeping are also undergoing a dramatic reshuffling. Discord delighted performance purists by finally ditching Electron in favor of a nimble, Rust-based client, proving that user experience can still win out. Conversely, enterprise friction is tightening elsewhere, with VMware now slapping support articles behind strict entitlement-verified logins, squeezing IT professionals. Social platforms are similarly tweaking their ecosystems, with Threads rolling out its own iteration of Instagram’s 'Close Friends' feature to retain intimate engagement.\n\nAs we look ahead, the intersection of autonomous logistics, regulatory shifts—such as the unfolding FCC TV ownership cap repeal—and energy demands will dictate the industry's closing weeks of the year. Expect founders and regulators alike to double down on hardware solutions for software problems, while the public continues to push back against the overhead noise of modern progress.",
+  "articles": [
+    {
+      "title": "For sale: Custom space program, ready to launch",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+      "published_at": "Sat, 12 Dec 2026 12:11:14 +0000"
+    },
+    {
+      "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+      "published_at": "Sat, 12 Dec 2026 11:00:57 +0000"
+    },
+    {
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "published_at": "Sat, 12 Dec 2026 00:11:21 +0000"
+    },
+    {
+      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+      "published_at": "Fri, 11 Dec 2026 22:44:19 +0000"
+    },
+    {
+      "title": "Discord is ditching Electron for a new Rust-based client",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
+      "published_at": "Fri, 11 Dec 2026 22:24:07 +0000"
+    },
+    {
+      "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
+      "published_at": "Fri, 11 Dec 2026 21:44:27 +0000"
+    },
+    {
+      "title": "VMware now requires “entitlement-verified logins” to access support articles",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+      "published_at": "Fri, 11 Dec 2026 21:21:37 +0000"
+    },
+    {
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "published_at": "Fri, 11 Dec 2026 20:57:05 +0000"
+    },
+    {
+      "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
+      "published_at": "Fri, 11 Dec 2026 20:07:30 +0000"
+    },
+    {
+      "title": "CDC finally reports all measles deaths after RFK Jr. deleted some from data",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/",
+      "published_at": "Fri, 11 Dec 2026 19:49:32 +0000"
+    },
+    {
+      "title": "Noise complaints soar as delivery drones reach more US cities, FAA data shows",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/",
+      "published_at": "Fri, 11 Dec 2026 19:25:36 +0000"
+    },
+    {
+      "title": "Trump FCC repeal of TV ownership cap to take effect as court denies stay request",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-fcc-repeal-of-tv-ownership-cap-to-take-effect-as-court-denies-stay-request/",
+      "published_at": "Fri, 11 Dec 2026 19:05:47 +0000"
+    },
+    {
+      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+      "published_at": "Fri, 11 Dec 2026 18:35:40 +0000"
+    },
+    {
+      "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
+      "published_at": "Fri, 11 Dec 2026 17:45:13 +0000"
+    },
+    {
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "published_at": "Fri, 11 Dec 2026 16:10:27 +0000"
+    },
+    {
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "published_at": "Fri, 11 Dec 2026 16:05:06 +0000"
+    },
+    {
+      "title": "Jensen Huang had another bad day in Congress",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "published_at": "Fri, 11 Dec 2026 15:59:27 +0000"
+    },
+    {
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "published_at": "Fri, 11 Dec 2026 07:41:20 +0000"
+    },
+    {
+      "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
+      "published_at": "Fri, 11 Dec 2026 06:13:00 +0000"
+    },
+    {
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "published_at": "Fri, 11 Dec 2026 00:55:42 +0000"
+    }
+  ],
+  "image_path": "/assets/headers/2026-12-12.svg",
+  "generated_at": "2026-12-12T21:12:16+05:30"
+}
