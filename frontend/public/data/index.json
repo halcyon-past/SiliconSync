@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-13",
+    "headline": "AI Hits Turbulence as Hardware and Software Pivot",
+    "preview": "The unstoppable momentum of the generative AI boom is showing unmistakable signs of friction. Industry heavyweights are facing mounting headwinds, highlighted by reports of a major revenue slowdown at",
+    "image_path": "/assets/headers/2026-12-13.svg"
+  },
+  {
     "date": "2026-12-12",
     "headline": "From Quantum Quests to Corporate Quagmire: Tech's Wild Ride",
     "preview": "When NASA has to resort to the ultimate universal fix—turning Voyager 1 off and on again—you know the tech landscape is pushing into uncharted territory. Space exploration remains a paradox of ancient",
@@ -532,11 +538,5 @@
     "headline": "AI Soars, Tesla Pivots, Oura Goes Public",
     "preview": "Tesla CEO Elon Musk has never shied away from audacious plays, but his latest gambit – inviting private citizens to purchase and operate fleets of Cybercabs – marks a pivotal ‘fork in the road’ moment",
     "image_path": "/assets/headers/2026-09-04.svg"
-  },
-  {
-    "date": "2026-09-03",
-    "headline": "Google Spared, AI Rises, Cyber Threats Persist",
-    "preview": "The tech world collectively held its breath yesterday as Google emerged largely unscathed from its protracted antitrust battle, a verdict that reshapes the regulatory landscape for big tech. A US cour",
-    "image_path": "/assets/headers/2026-09-03.svg"
   }
 ]
