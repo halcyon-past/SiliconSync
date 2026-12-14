@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-14",
+    "headline": "AI Realities, Software Shifts, and Cosmic Frontiers",
+    "preview": "As 2026 winds down, the tech landscape is being reshaped by existential questions surrounding artificial intelligence, major infrastructure shifts, and our ongoing fascination with the cosmos. The AI ",
+    "image_path": "/assets/headers/2026-12-14.svg"
+  },
+  {
     "date": "2026-12-13",
     "headline": "AI Hits Turbulence as Hardware and Software Pivot",
     "preview": "The unstoppable momentum of the generative AI boom is showing unmistakable signs of friction. Industry heavyweights are facing mounting headwinds, highlighted by reports of a major revenue slowdown at",
@@ -532,11 +538,5 @@
     "headline": "AI's Unruly Ascent: Funds, Fears, and Futures",
     "preview": "The tech world is grappling with a profound paradox: unprecedented AI advancement juxtaposed with unsettling questions of control. Today's most arresting revelation comes from OpenAI, where reports su",
     "image_path": "/assets/headers/2026-09-05.svg"
-  },
-  {
-    "date": "2026-09-04",
-    "headline": "AI Soars, Tesla Pivots, Oura Goes Public",
-    "preview": "Tesla CEO Elon Musk has never shied away from audacious plays, but his latest gambit – inviting private citizens to purchase and operate fleets of Cybercabs – marks a pivotal ‘fork in the road’ moment",
-    "image_path": "/assets/headers/2026-09-04.svg"
   }
 ]

@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-14",
+  "headline": "AI Realities, Software Shifts, and Cosmic Frontiers",
+  "summary": "As 2026 winds down, the tech landscape is being reshaped by existential questions surrounding artificial intelligence, major infrastructure shifts, and our ongoing fascination with the cosmos. The AI discourse has taken a darker, more pragmatic turn: users are increasingly demanding robust safety guardrails—particularly on platforms like Claude—while researchers have uncovered both bizarre vulnerabilities (like how playing Tetris can inexplicably hinder AI cyberattacks) and troubling corporate trends, such as bankrupt startups auctioning off employee data to AI vultures. Meanwhile, the industry is grappling with friction in high-profile partnerships, highlighted by Google reportedly pausing its work with data-labeling firm Mercor and Brooklyn's Pioneer Works issuing deep apologies for hosting a controversial Palantir-associated gathering.\n\nOn the hardware and software fronts, developers are making aggressive plays for performance and user experience. Discord has shocked the desktop ecosystem by announcing it is finally ditching the resource-heavy Electron framework in favor of a sleek, Rust-based client. Hardware enthusiasts, meanwhile, are already looking ahead to 2027, with rumors swirling that Apple is poised to launch an expansive lineup of iPhones alongside long-awaited smart glasses. In the mobility sector, Rivian is finally seeing tangible dividends from its heavy-stakes bet on autonomous driving technology.\n\nBeyond consumer tech, the intersection of science and policy continues to throw up fascinating curveballs. Public health experts are racing to build surveillance systems capable of getting ahead of El Niño-triggered disease outbreaks, while astronomers debate the true nature of 'zombie planets' that deceptively mimic the atmospheric signatures of life. Deep in the space sector, historic milestones are finding new life—from the Soviet space program's birthplace being integrated into NASA's modern Moon initiative, to crowdsourced efforts to digitize Arthur C. Clarke's correspondence.\n\nAs we look ahead to the final weeks of the year, expect the tech world to balance holiday fatigue with aggressive positioning for 2027. Watch for tighter data regulations, the fallout from corporate bankruptcies feeding the AI data machine, and whether Apple's rumored hardware blitz can redefine consumer wearables and mobile dominance in the year to come.",
+  "articles": [
+    {
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "published_at": "Sun, 13 Dec 2026 21:51:05 +0000"
+    },
+    {
+      "title": "The best apps to make new friends right now",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
+      "published_at": "Sun, 13 Dec 2026 20:00:00 +0000"
+    },
+    {
+      "title": "Claude users’ biggest request is AI safety",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "published_at": "Sun, 13 Dec 2026 19:33:17 +0000"
+    },
+    {
+      "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+      "published_at": "Sun, 13 Dec 2026 18:46:34 +0000"
+    },
+    {
+      "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+      "published_at": "Sun, 13 Dec 2026 17:05:00 +0000"
+    },
+    {
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "published_at": "Sun, 13 Dec 2026 16:00:00 +0000"
+    },
+    {
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "published_at": "Sun, 13 Dec 2026 15:00:00 +0000"
+    },
+    {
+      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+      "published_at": "Sun, 13 Dec 2026 12:05:14 +0000"
+    },
+    {
+      "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+      "published_at": "Sat, 12 Dec 2026 22:10:44 +0000"
+    },
+    {
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "published_at": "Sat, 12 Dec 2026 20:50:56 +0000"
+    },
+    {
+      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+      "published_at": "Sat, 12 Dec 2026 20:00:00 +0000"
+    },
+    {
+      "title": "For sale: Custom space program, ready to launch",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+      "published_at": "Sat, 12 Dec 2026 12:11:14 +0000"
+    },
+    {
+      "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+      "published_at": "Sat, 12 Dec 2026 11:00:57 +0000"
+    },
+    {
+      "title": "\"Zombie Planets\" appear to harbor life, but that may be an illusion",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
+      "published_at": "Mon, 14 Dec 2026 15:38:29 +0000"
+    },
+    {
+      "title": "The Soviet space program was born there—now it's part of NASA's new Moon program",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/",
+      "published_at": "Mon, 14 Dec 2026 14:59:03 +0000"
+    },
+    {
+      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+      "published_at": "Mon, 14 Dec 2026 12:00:59 +0000"
+    },
+    {
+      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+      "published_at": "Fri, 11 Dec 2026 22:44:19 +0000"
+    },
+    {
+      "title": "Discord is ditching Electron for a new Rust-based client",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
+      "published_at": "Fri, 11 Dec 2026 22:24:07 +0000"
+    },
+    {
+      "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
+      "published_at": "Fri, 11 Dec 2026 21:44:27 +0000"
+    },
+    {
+      "title": "VMware now requires “entitlement-verified logins” to access support articles",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+      "published_at": "Fri, 11 Dec 2026 21:21:37 +0000"
+    }
+  ],
+  "image_path": "/assets/headers/2026-12-14.svg",
+  "generated_at": "2026-12-14T21:23:55+05:30"
+}
