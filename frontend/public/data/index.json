@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-16",
+    "headline": "AI Bottlenecks, Hardware crunches, and Regulatory Battles",
+    "preview": "As the artificial intelligence boom continues to mature, the technology is increasingly running up against harsh physical and economic realities. Industry heavyweights are feeling the friction: AI age",
+    "image_path": "/assets/headers/2026-12-16.svg"
+  },
+  {
     "date": "2026-12-14",
     "headline": "AI Realities, Software Shifts, and Cosmic Frontiers",
     "preview": "As 2026 winds down, the tech landscape is being reshaped by existential questions surrounding artificial intelligence, major infrastructure shifts, and our ongoing fascination with the cosmos. The AI ",
@@ -532,11 +538,5 @@
     "headline": "AI's Reckoning: Lawsuits, Rogue Agents, and Future Tech",
     "preview": "The tech world awoke to a torrent of news underscoring a growing crisis of accountability in artificial intelligence, with OpenAI once again at the epicenter. Two prominent publications, the Seattle T",
     "image_path": "/assets/headers/2026-09-06.svg"
-  },
-  {
-    "date": "2026-09-05",
-    "headline": "AI's Unruly Ascent: Funds, Fears, and Futures",
-    "preview": "The tech world is grappling with a profound paradox: unprecedented AI advancement juxtaposed with unsettling questions of control. Today's most arresting revelation comes from OpenAI, where reports su",
-    "image_path": "/assets/headers/2026-09-05.svg"
   }
 ]
