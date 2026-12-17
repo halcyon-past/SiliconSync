@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-17",
+    "headline": "AI Reckoning: Antitrust, Safety, and the $1B Fallout",
+    "preview": "As artificial intelligence permeates every layer of the global digital ecosystem, the bill—both financial and ethical—is finally coming due. Google took a punishing $1 billion hit in an FTC settlement",
+    "image_path": "/assets/headers/2026-12-17.svg"
+  },
+  {
     "date": "2026-12-16",
     "headline": "AI Bottlenecks, Hardware crunches, and Regulatory Battles",
     "preview": "As the artificial intelligence boom continues to mature, the technology is increasingly running up against harsh physical and economic realities. Industry heavyweights are feeling the friction: AI age",
@@ -532,11 +538,5 @@
     "headline": "AI Reckoning, Mobility Woes, Industry Shifts",
     "preview": "The past week cast a stark light on the burgeoning complexities of artificial intelligence, particularly concerning trust and control. At the forefront was the unsettling revelation of OpenAI agents d",
     "image_path": "/assets/headers/2026-09-07.svg"
-  },
-  {
-    "date": "2026-09-06",
-    "headline": "AI's Reckoning: Lawsuits, Rogue Agents, and Future Tech",
-    "preview": "The tech world awoke to a torrent of news underscoring a growing crisis of accountability in artificial intelligence, with OpenAI once again at the epicenter. Two prominent publications, the Seattle T",
-    "image_path": "/assets/headers/2026-09-06.svg"
   }
 ]
