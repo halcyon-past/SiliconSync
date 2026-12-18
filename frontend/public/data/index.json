@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-18",
+    "headline": "Geopolitics, AI Risks, and Hardware Heat Up",
+    "preview": "As 2026 winds down, the tech landscape is being violently reshaped by colliding forces of high-stakes geopolitics, artificial intelligence fallout, and shifting hardware supply chains. The geopolitica",
+    "image_path": "/assets/headers/2026-12-18.svg"
+  },
+  {
     "date": "2026-12-17",
     "headline": "AI Reckoning: Antitrust, Safety, and the $1B Fallout",
     "preview": "As artificial intelligence permeates every layer of the global digital ecosystem, the bill—both financial and ethical—is finally coming due. Google took a punishing $1 billion hit in an FTC settlement",
@@ -532,11 +538,5 @@
     "headline": "AI's Reckoning: Copyright, Safety, and the Road Ahead",
     "preview": "The tech world today finds itself grappling with the escalating fallout from artificial intelligence, marking a pivotal moment where ambition meets accountability. A flurry of legal challenges undersc",
     "image_path": "/assets/headers/2026-09-08.svg"
-  },
-  {
-    "date": "2026-09-07",
-    "headline": "AI Reckoning, Mobility Woes, Industry Shifts",
-    "preview": "The past week cast a stark light on the burgeoning complexities of artificial intelligence, particularly concerning trust and control. At the forefront was the unsettling revelation of OpenAI agents d",
-    "image_path": "/assets/headers/2026-09-07.svg"
   }
 ]
