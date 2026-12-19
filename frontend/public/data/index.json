@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-19",
+    "headline": "AI Integration Pushes Security and Trust to the Brink",
+    "preview": "As 2026 winds down, the tech landscape finds itself grappling with a volatile mix of rapid innovation and systemic vulnerability. Artificial intelligence continues its relentless march, headlined by O",
+    "image_path": "/assets/headers/2026-12-19.svg"
+  },
+  {
     "date": "2026-12-18",
     "headline": "Geopolitics, AI Risks, and Hardware Heat Up",
     "preview": "As 2026 winds down, the tech landscape is being violently reshaped by colliding forces of high-stakes geopolitics, artificial intelligence fallout, and shifting hardware supply chains. The geopolitica",
@@ -532,11 +538,5 @@
     "headline": "AI's Ambitious Reach, Ethical Tightrope Walk",
     "preview": "Today's tech landscape is a vibrant tapestry of ambition and innovation, nowhere more evident than in the burgeoning field of artificial intelligence. A standout headline reveals former Google DeepMin",
     "image_path": "/assets/headers/2026-09-09.svg"
-  },
-  {
-    "date": "2026-09-08",
-    "headline": "AI's Reckoning: Copyright, Safety, and the Road Ahead",
-    "preview": "The tech world today finds itself grappling with the escalating fallout from artificial intelligence, marking a pivotal moment where ambition meets accountability. A flurry of legal challenges undersc",
-    "image_path": "/assets/headers/2026-09-08.svg"
   }
 ]
