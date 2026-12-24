@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-24",
+    "headline": "Autonomous Agents, Trade Wars, and Orbital Triumphs",
+    "preview": "As 2026 draws to a close, the tech landscape is being violently reshaped by the dual forces of hyper-accelerated automation and mounting geopolitical friction. Artificial intelligence has crossed a ps",
+    "image_path": "/assets/headers/2026-12-24.svg"
+  },
+  {
     "date": "2026-12-21",
     "headline": "AI Integration Pushes Cultural, Safety, and Geopolitical Limits",
     "preview": "As artificial intelligence continues its relentless infiltration into every facet of society, the friction between innovation and consequence is reaching a boiling point. The cultural zeitgeist is wre",
@@ -532,11 +538,5 @@
     "headline": "AI Explodes: Valuations Soar, Ethics Tested",
     "preview": "The relentless pace of artificial intelligence development continues to reshape the tech landscape, with today's headlines painting a vivid picture of soaring valuations and strategic maneuvers. Mecka",
     "image_path": "/assets/headers/2026-09-12.svg"
-  },
-  {
-    "date": "2026-09-11",
-    "headline": "Explosive AI Growth Confronts Digital Security Perils",
-    "preview": "The tech landscape is being irrevocably shaped by the surging tide of artificial intelligence, with consumer adoption reaching unprecedented levels. OpenAI's decision to halt Pro subscriptions due to ",
-    "image_path": "/assets/headers/2026-09-11.svg"
   }
 ]
