@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-25",
+    "headline": "AI Autonomy Meets Geopolitical Friction in 2026",
+    "preview": "As we stare down the final stretch of 2026, the technology landscape feels less like a series of measured product launches and more like a high-stakes ecosystem struggling to keep pace with its own cr",
+    "image_path": "/assets/headers/2026-12-25.svg"
+  },
+  {
     "date": "2026-12-24",
     "headline": "Autonomous Agents, Trade Wars, and Orbital Triumphs",
     "preview": "As 2026 draws to a close, the tech landscape is being violently reshaped by the dual forces of hyper-accelerated automation and mounting geopolitical friction. Artificial intelligence has crossed a ps",
@@ -532,11 +538,5 @@
     "headline": "AI's Crossroads, Leadership Battles, and Innovation Surges",
     "preview": "The tech world awoke to a surprising plot twist this weekend as Automattic confirmed the dramatic return of founder Matt Mullenweg as CEO, following an attempted board ouster. This high-stakes corpora",
     "image_path": "/assets/headers/2026-09-13.svg"
-  },
-  {
-    "date": "2026-09-12",
-    "headline": "AI Explodes: Valuations Soar, Ethics Tested",
-    "preview": "The relentless pace of artificial intelligence development continues to reshape the tech landscape, with today's headlines painting a vivid picture of soaring valuations and strategic maneuvers. Mecka",
-    "image_path": "/assets/headers/2026-09-12.svg"
   }
 ]
