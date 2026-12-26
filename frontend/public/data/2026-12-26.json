@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-26",
+  "headline": "AI Reckonings, Regulatory Clashes, and 2026's Tech Hangover",
+  "summary": "As 2026 draws to a close, the tech landscape finds itself grappling with a dizzying mix of regulatory pushback, existential AI fatigue, and hardware milestones. OpenAI's Sam Altman kicked off high-level governance debates by proposing a new federal agency dedicated to AI safety, even as the tech's cultural footprint expands into unexpected corners—from anti-capitalist poet agents to UK judges drowning in AI-generated legal complaints. Meanwhile, software ecosystems continue to tightly bind themselves to LLMs, with productivity staples like the to-do app *Things* integrating directly with ChatGPT and Claude.\n\nHardware and autonomy are hitting major—and often contentious—milestones. Tesla delivered its very first Cybercab to a private customer, signaling a tangible step toward autonomous fleets, while hardware privacy faced stern legal walls in Europe, where a Dutch court banned Meta’s smart glasses over severe public privacy risks. Regulatory pressure isn't just targeting wearables; Roblox agreed to a hefty $75 million settlement over a Texas child safety lawsuit, underscoring the mounting accountability demanded of digital platforms.\n\nBeyond Earth-bound policy battles, the cosmos and scientific integrity both offered stark reminders of complexity. Europe's BepiColombo spacecraft encountered yet another obstacle on its grueling trajectory to Mercury, and researchers raised alarms over academic integrity after discovering hundreds of published papers featuring randomly generated data. Yet, space exploration still offers windows of ingenuity, with recent missions using views of Earth to refine how we might one day spot oceans on exoplanets.\n\nAs we look back on a year that left many consumers feeling mentally stretched—spawning phenomena like AI \"pace-quitting\" and a collective exhaustion with corporate gadget pushes—the industry is pausing to reflect. Watch for shifting regulatory frameworks and enterprise accountability measures to dominate the early months of 2027 as lawmakers and developers alike try to catch their breath.",
+  "articles": [
+    {
+      "title": "In Memoriam: Our top 12 Clint Eastwood films",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+      "published_at": "Wed, 23 Dec 2026 23:10:59 +0000"
+    },
+    {
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "published_at": "Wed, 23 Dec 2026 22:19:38 +0000"
+    },
+    {
+      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+      "published_at": "Wed, 23 Dec 2026 21:00:50 +0000"
+    },
+    {
+      "title": "Tesla delivers its first Cybercab to a private customer",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+      "published_at": "Wed, 23 Dec 2026 19:27:01 +0000"
+    },
+    {
+      "title": "One of the most intricate planetary missions ever stung by its own complexity",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+      "published_at": "Wed, 23 Dec 2026 19:00:10 +0000"
+    },
+    {
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "published_at": "Wed, 23 Dec 2026 18:30:32 +0000"
+    },
+    {
+      "title": "Hundreds of papers include randomly generated data",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+      "published_at": "Wed, 23 Dec 2026 17:50:51 +0000"
+    },
+    {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "published_at": "Thu, 24 Dec 2026 22:32:42 +0000"
+    },
+    {
+      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+      "published_at": "Thu, 24 Dec 2026 18:44:38 +0000"
+    },
+    {
+      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+      "published_at": "Thu, 24 Dec 2026 16:38:02 +0000"
+    },
+    {
+      "title": "Why tech made us feel insane this year",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "published_at": "Thu, 24 Dec 2026 16:01:28 +0000"
+    },
+    {
+      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+      "published_at": "Thu, 24 Dec 2026 15:40:17 +0000"
+    },
+    {
+      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+      "published_at": "Thu, 24 Dec 2026 15:00:23 +0000"
+    },
+    {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "published_at": "Thu, 24 Dec 2026 15:00:00 +0000"
+    },
+    {
+      "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+      "published_at": "Thu, 24 Dec 2026 13:45:26 +0000"
+    },
+    {
+      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+      "published_at": "Thu, 24 Dec 2026 13:00:41 +0000"
+    },
+    {
+      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+      "published_at": "Thu, 24 Dec 2026 12:00:10 +0000"
+    },
+    {
+      "title": "A look back at the European unicorns of 2026",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+      "published_at": "Fri, 25 Dec 2026 23:45:00 +0000"
+    },
+    {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "published_at": "Fri, 25 Dec 2026 23:25:29 +0000"
+    },
+    {
+      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+      "published_at": "Fri, 25 Dec 2026 11:00:28 +0000"
+    }
+  ],
+  "image_path": "/assets/headers/2026-12-26.svg",
+  "generated_at": "2026-12-26T12:57:29+05:30"
+}

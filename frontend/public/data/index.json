@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-26",
+    "headline": "AI Reckonings, Regulatory Clashes, and 2026's Tech Hangover",
+    "preview": "As 2026 draws to a close, the tech landscape finds itself grappling with a dizzying mix of regulatory pushback, existential AI fatigue, and hardware milestones. OpenAI's Sam Altman kicked off high-lev",
+    "image_path": "/assets/headers/2026-12-26.svg"
+  },
+  {
     "date": "2026-12-25",
     "headline": "AI Autonomy Meets Geopolitical Friction in 2026",
     "preview": "As we stare down the final stretch of 2026, the technology landscape feels less like a series of measured product launches and more like a high-stakes ecosystem struggling to keep pace with its own cr",
@@ -532,11 +538,5 @@
     "headline": "AI's Crossroads: Safeguards, Shifting Bets, & Corporate Plays",
     "preview": "The tech landscape this week presents a portrait of an industry wrestling with its own colossal creations, primarily artificial intelligence. Mounting concerns over AI's trajectory dominated headlines",
     "image_path": "/assets/headers/2026-09-14.svg"
-  },
-  {
-    "date": "2026-09-13",
-    "headline": "AI's Crossroads, Leadership Battles, and Innovation Surges",
-    "preview": "The tech world awoke to a surprising plot twist this weekend as Automattic confirmed the dramatic return of founder Matt Mullenweg as CEO, following an attempted board ouster. This high-stakes corpora",
-    "image_path": "/assets/headers/2026-09-13.svg"
   }
 ]
