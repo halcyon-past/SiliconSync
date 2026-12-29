@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-29",
+    "headline": "Navigating AI's Expanding Frontiers and Security Realities",
+    "preview": "As we stare down the final stretch of 2026, the tech landscape is grappling with the profound paradox of artificial intelligence: it is simultaneously our most ambitious frontier and our most complex ",
+    "image_path": "/assets/headers/2026-12-29.svg"
+  },
+  {
     "date": "2026-12-26",
     "headline": "AI Reckonings, Regulatory Clashes, and 2026's Tech Hangover",
     "preview": "As 2026 draws to a close, the tech landscape finds itself grappling with a dizzying mix of regulatory pushback, existential AI fatigue, and hardware milestones. OpenAI's Sam Altman kicked off high-lev",
@@ -532,11 +538,5 @@
     "headline": "AI Accelerated, Space Militarized, Apple Reborn",
     "preview": "The lines between geopolitics, cutting-edge technology, and everyday life blurred significantly this week, as the US military made the unprecedented confirmation of deploying weapons in orbit. This re",
     "image_path": "/assets/headers/2026-09-15.svg"
-  },
-  {
-    "date": "2026-09-14",
-    "headline": "AI's Crossroads: Safeguards, Shifting Bets, & Corporate Plays",
-    "preview": "The tech landscape this week presents a portrait of an industry wrestling with its own colossal creations, primarily artificial intelligence. Mounting concerns over AI's trajectory dominated headlines",
-    "image_path": "/assets/headers/2026-09-14.svg"
   }
 ]
