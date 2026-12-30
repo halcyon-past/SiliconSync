@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-30",
+    "headline": "Navigating the Complex Fault Lines of AI",
+    "preview": "As the tech industry closes out the year, the public-facing optimism surrounding artificial intelligence is increasingly clashing with private anxieties. Recent revelations show a stark divide between",
+    "image_path": "/assets/headers/2026-12-30.svg"
+  },
+  {
     "date": "2026-12-29",
     "headline": "Navigating AI's Expanding Frontiers and Security Realities",
     "preview": "As we stare down the final stretch of 2026, the tech landscape is grappling with the profound paradox of artificial intelligence: it is simultaneously our most ambitious frontier and our most complex ",
@@ -532,11 +538,5 @@
     "headline": "AI's Reckoning: From Regulation to Orbit",
     "preview": "The week's tech news pulses with a familiar tension: the relentless march of innovation against the growing demands for accountability. Nvidia CEO Jensen Huang boldly declared that AI regulation is un",
     "image_path": "/assets/headers/2026-09-16.svg"
-  },
-  {
-    "date": "2026-09-15",
-    "headline": "AI Accelerated, Space Militarized, Apple Reborn",
-    "preview": "The lines between geopolitics, cutting-edge technology, and everyday life blurred significantly this week, as the US military made the unprecedented confirmation of deploying weapons in orbit. This re",
-    "image_path": "/assets/headers/2026-09-15.svg"
   }
 ]
