@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-31",
+    "headline": "Navigating the Shifting Tides of 2026 Tech",
+    "preview": "As we close the book on 2026, the tech landscape stands at a fascinating crossroads of inflated promises and quiet, foundational breakthroughs. Artificial intelligence continues to dominate boardroom ",
+    "image_path": "/assets/headers/2026-12-31.svg"
+  },
+  {
     "date": "2026-12-30",
     "headline": "Navigating the Complex Fault Lines of AI",
     "preview": "As the tech industry closes out the year, the public-facing optimism surrounding artificial intelligence is increasingly clashing with private anxieties. Recent revelations show a stark divide between",
@@ -532,11 +538,5 @@
     "headline": "AI Surges, Wearables Wobble, SpaceX Shifts",
     "preview": "The tech world woke up to a seismic shift in private capital today, as a long-time backer began distributing SpaceX stock to its investors. This move underscores the ongoing maturation of once-private",
     "image_path": "/assets/headers/2026-09-17.svg"
-  },
-  {
-    "date": "2026-09-16",
-    "headline": "AI's Reckoning: From Regulation to Orbit",
-    "preview": "The week's tech news pulses with a familiar tension: the relentless march of innovation against the growing demands for accountability. Nvidia CEO Jensen Huang boldly declared that AI regulation is un",
-    "image_path": "/assets/headers/2026-09-16.svg"
   }
 ]
