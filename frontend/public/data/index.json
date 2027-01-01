@@ -1,5 +1,11 @@
 [
   {
+    "date": "2027-01-01",
+    "headline": "Navigating the Post-Hype Reality of 2027 Tech",
+    "preview": "As we cross the threshold into 2027, the tech landscape is waking up from a chaotic year of overpromises, regulatory reckonings, and hyper-fixations. Artificial intelligence continues to stretch the b",
+    "image_path": "/assets/headers/2027-01-01.svg"
+  },
+  {
     "date": "2026-12-31",
     "headline": "Navigating the Shifting Tides of 2026 Tech",
     "preview": "As we close the book on 2026, the tech landscape stands at a fascinating crossroads of inflated promises and quiet, foundational breakthroughs. Artificial intelligence continues to dominate boardroom ",
@@ -532,11 +538,5 @@
     "headline": "AI Near-Miss: Global Tech Grapples with Intelligence",
     "preview": "The chilling prospect of an AI-induced conflict became frighteningly real this week, as reports surfaced that a sophisticated AI hallucination nearly triggered a US military operation. The incident, s",
     "image_path": "/assets/headers/2026-09-19.svg"
-  },
-  {
-    "date": "2026-09-17",
-    "headline": "AI Surges, Wearables Wobble, SpaceX Shifts",
-    "preview": "The tech world woke up to a seismic shift in private capital today, as a long-time backer began distributing SpaceX stock to its investors. This move underscores the ongoing maturation of once-private",
-    "image_path": "/assets/headers/2026-09-17.svg"
   }
 ]
