@@ -1,5 +1,11 @@
 [
   {
+    "date": "2027-01-02",
+    "headline": "Navigating the Paradoxes of the AI Era",
+    "preview": "As we step into 2027, the tech landscape is defined by a dizzying paradox of monumental leaps and sobering market corrections. Artificial intelligence continues to stretch the boundaries of human comp",
+    "image_path": "/assets/headers/2027-01-02.svg"
+  },
+  {
     "date": "2027-01-01",
     "headline": "Navigating the Post-Hype Reality of 2027 Tech",
     "preview": "As we cross the threshold into 2027, the tech landscape is waking up from a chaotic year of overpromises, regulatory reckonings, and hyper-fixations. Artificial intelligence continues to stretch the b",
@@ -532,11 +538,5 @@
     "headline": "AI's Wake-Up Call: Near Misses and Future Imperatives",
     "preview": "The tech world woke up to a stark reminder this week of artificial intelligence's perilous edge, with a chilling report revealing an AI hallucination of Chinese nuclear components nearly triggered a U",
     "image_path": "/assets/headers/2026-09-21.svg"
-  },
-  {
-    "date": "2026-09-19",
-    "headline": "AI Near-Miss: Global Tech Grapples with Intelligence",
-    "preview": "The chilling prospect of an AI-induced conflict became frighteningly real this week, as reports surfaced that a sophisticated AI hallucination nearly triggered a US military operation. The incident, s",
-    "image_path": "/assets/headers/2026-09-19.svg"
   }
 ]
